@@ -2,6 +2,9 @@
 
 用强化学习（PPO）训练一个 AI，让它玩通星露谷酒吧街机里的 Junimo Kart（矿车游戏）。
 
+- 模型存档（全部 checkpoint、录像、日志）：https://huggingface.co/wwqcleverghost/junimo-kart-ppo
+- 训练曲线（wandb）：https://forge.coreweave.com/wandb/wwqcleverghost/junimo-kart-ppo
+
 ## 训练结果（约 200M 步）
 
 通关率 = 按真实规则（3 条命）从关卡开头开始的局里，走到终点的比例（训练日志里最后 6M 步的平均）。
