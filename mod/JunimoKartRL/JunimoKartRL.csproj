@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>JunimoKartRL</AssemblyName>
+    <RootNamespace>JunimoKartRL</RootNamespace>
+    <Version>0.1.0</Version>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+
+    <!-- 星露谷安装位置（你的电脑上在 D 盘 Steam） -->
+    <GamePath>D:\Steam\steamapps\common\Stardew Valley</GamePath>
+    <!-- 编译后自动复制到游戏的 Mods 文件夹 -->
+    <EnableModDeploy>true</EnableModDeploy>
+    <EnableModZip>false</EnableModZip>
+    <!-- 引用 SMAPI 自带的 Harmony（用来给游戏函数打补丁） -->
+    <EnableHarmony>true</EnableHarmony>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Pathoschild.Stardew.ModBuildConfig" Version="4.3.2" />
+  </ItemGroup>
+
+</Project>

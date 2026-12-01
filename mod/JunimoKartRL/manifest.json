@@ -1,0 +1,10 @@
+{
+  "Name": "Junimo Kart RL Bridge",
+  "Author": "wwq",
+  "Version": "0.1.0",
+  "Description": "Exposes Junimo Kart state over a local socket so a reinforcement-learning agent can play it.",
+  "UniqueID": "wwq.JunimoKartRL",
+  "EntryDll": "JunimoKartRL.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
